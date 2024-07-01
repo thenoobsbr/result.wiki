@@ -158,8 +158,6 @@ We welcome contributions from the community! To contribute to TheNoobs.Results, 
 7. Commit and push your changes to your fork.
 8. Open a pull request to the main repository.
 
-For detailed instructions, refer to the [CONTRIBUTING.md](CONTRIBUTING.md) file.
-
 ---
 
 Thank you for using and contributing to TheNoobs.Results! If you have any questions or need assistance, feel free to open an issue on GitHub.
