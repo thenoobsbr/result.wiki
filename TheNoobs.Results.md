@@ -1,5 +1,3 @@
-## Welcome to TheNoobs.Results Library
-
 TheNoobs.Results library implements the Result pattern along with Railway Oriented Programming (ROP), which are functional programming paradigms aimed at handling errors and chaining operations effectively. This library is designed to promote code robustness and clarity, ensuring that all potential errors are explicitly handled.
 
 ## Contents
