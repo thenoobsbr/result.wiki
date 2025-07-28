@@ -128,7 +128,8 @@ var result = GetFail(new NotFoundFail())
 You are now able to access previous success during a Catch:
 
 ```csharp
-var result = GetSuccess().Bind(_ => GetFail(new NotFoundFail()))
+var result = GetSuccess()
+    .Bind(_ => GetFail(new NotFoundFail()))
     .Catch<int, NotFoundFail>((fail, bind) => bind.GetValue<FirstSuccess>());
 ```
 
