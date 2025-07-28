@@ -125,6 +125,13 @@ var result = GetFail(new NotFoundFail())
     .Catch<int, NotFoundFail>(x => GetSuccess(2));
 ```
 
+You are now able to access previous success during a Catch:
+
+```csharp
+var result = GetSuccess().Bind(_ => GetFail(new NotFoundFail()))
+    .Catch<int, NotFoundFail>((fail, bind) => bind.GetValue<FirstSuccess>());
+```
+
 ## Testing
 
 TheNoobs.Results library uses Behavior Driven Development (BDD) for testing. The tests are written using xUnit and FluentAssertions, ensuring that the library behaves as expected under various scenarios.
